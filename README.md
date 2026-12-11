@@ -112,6 +112,10 @@ drift, so run `python3 tools/slim_firmware.py` after changing the firmware.
 
 See [CONFIG_FORMAT.md](CONFIG_FORMAT.md). `firmware/config.json` is a starter pack (two autotune
 presets and two from Adafruit's demo). `examples/adafruit-demo.json` is Adafruit's original pack.
+The editor's **Start from** list has more starters, among them Night call (a Kavinsky-style vocoder),
+Harder better faster stronger, Practice amp (a Strokes-style voice through a small overdriven amp) and
+Tape slap (an LCD Soundsystem-style voice with tape grit, a double and slap-back), the last two with
+light chromatic autotune.
 
 ## Tests
 
